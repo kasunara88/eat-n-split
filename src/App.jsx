@@ -1,3 +1,6 @@
+import Button from "./components/Button";
+import FormAddFriends from "./components/FormAddFriends";
+import FormSplitBill from "./components/FormSplitBill";
 import FriendsList from "./components/FriendsList";
 
 const initialFriends = [
@@ -22,11 +25,15 @@ const initialFriends = [
 ];
 
 function App() {
+  const friends = initialFriends;
   return (
     <div className="app">
       <div className="sidebar">
-        <FriendsList />
+        <FriendsList friends={friends} />
+        <FormAddFriends />
+        <Button>Add friend</Button>
       </div>
+      <FormSplitBill />
     </div>
   );
 }
